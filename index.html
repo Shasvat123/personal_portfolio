@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shasvat Ranjan | AI/ML Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #111, #1a1a1a);
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #00ffcc;
+    }
+    header h1 {
+      color: #00ffcc;
+      font-size: 2.5em;
+      margin: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #00ffcc;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff0066;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #00ffcc;
+      border-bottom: 1px solid #333;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style-type: square;
+    }
+    .project, .experience {
+      background: #1a1a1a;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,255,204,0.2);
+    }
+    form {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,255,204,0.2);
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 5px;
+    }
+    input, textarea {
+      background: #1a1a1a;
+      color: #e0e0e0;
+    }
+    button {
+      background: #00ffcc;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff0066;
+      color: #fff;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid #00ffcc;
+      margin-top: 40px;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 300px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shasvat Ranjan</h1>
+    <p>AI/ML Engineer | Backend Developer | Innovator</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>AI/ML Engineering student with hands-on experience in scalable applications, backend development, and cutting-edge machine learning techniques. Skilled in Python, C++, MERN stack, and Graph Neural Networks. Passionate about solving real-world problems with intelligent automation.</p>
+    <audio controls>
+      <source src="intro.mp3" type="audio/mpeg">
+      Your browser does not support audio playback.
+    </audio>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Programming: Python, C++, JavaScript, PHP, SQL</li>
+      <li>Frameworks: React.js, Node.js, Django, Flask, FastAPI</li>
+      <li>Databases: MySQL, Oracle SQL, MongoDB</li>
+      <li>Cloud & DevOps: Google Cloud, Kubernetes, Docker, CI/CD</li>
+      <li>Core CS: DSA, OS, Computer Networks, OOPs</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="project">
+      <h3>Xhield</h3>
+      <p>Developed a GNN model for detecting vulnerabilities in Java code using Abstract Syntax Trees. Achieved ~92% accuracy using PyTorch Geometric.</p>
+      <video width="100%" controls>
+        <source src="project-demo.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    </article>
+    <article class="project">
+      <h3>Student Pass Predictor</h3>
+      <p>Machine learning web application predicting student outcomes with Logistic Regression. Backend built with Flask and frontend with HTML/CSS.</p>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <h3>SkureCloud Infosec | Machine Learning & Cybersecurity Intern</h3>
+      <p>April 2025 - July 2025</p>
+      <p>Worked on GNN-based vulnerability detection models for automated Java source code analysis.</p>
+    </div>
+    <div class="experience">
+      <h3>IBM Z Student Ambassador</h3>
+      <p>Sept 2025 - May 2026</p>
+      <p>Campus representative promoting mainframe computing, cloud integration, and financial-grade workloads.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your email" required>
+
+      <label><input type="checkbox"> Subscribe to newsletter</label>
+
+      <label for="message">Message:</label>
+      <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+
+    <h3>Connect with Me</h3>
+    <p>
+      <a href="http://www.linkedin.com/in/shasvat-ranjan" target="_blank">LinkedIn</a> | 
+      <a href="https://github.com/Shasvat123" target="_blank">GitHub</a> | 
+      <a href="https://leetcode.com/u/shasvatdsa/" target="_blank">LeetCode</a>
+    </p>
+
+    <iframe src="google.com/maps?sca_esv=3cba3ff7c6207a53&rlz=1C1JJTC_enIN1066IN1066&output=search&q=christ+kengeri+gmap&source=lnms&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeuYzzFkfneXafNx6OMdA4MQUafbvnu2jqORbxlgbMxvgK2ZI98ZtIwWPWxhix0wpn9_qK6Fq014yFE2y_eRZix3yUwn2_HKj24fJr8kDzMgJG_-cfoOkGgpXWykGqc0Io1MNI3fZa4nN3NEITD6L06tqy4u_RaSQ3HnTWDFNmCpt_JjLZg&entry=mc&ved=1t:200715&ictx=111"></iframe>
+  </section>
+
+  <footer>
+    <p>© 2025 Shasvat Ranjan | Designed with 💡 AI/ML Inspiration</p>
+  </footer>
+</body>
+</html>
